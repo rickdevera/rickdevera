@@ -84,7 +84,7 @@ Structured lab environments designed for practitioner learning.
 
 LinkedIn: https://linkedin.com/in/rdevera 
 YouTube: https://youtube.com/@play18daily
-Website: https://YOUR_SITE
+Website: https://www.rickdevera.com/
 
 ---
 
