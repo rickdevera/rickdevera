@@ -82,8 +82,8 @@ Structured lab environments designed for practitioner learning.
 
 ## Connect
 
-LinkedIn: https://linkedin.com/in/YOUR_PROFILE  
-YouTube: https://youtube.com/@YOUR_CHANNEL  
+LinkedIn: https://linkedin.com/in/rdevera 
+YouTube: https://youtube.com/@play18daily
 Website: https://YOUR_SITE
 
 ---
