@@ -1,4 +1,4 @@
-# Richard "Rick" Devera
+## Richard "Rick" Devera
 
 Cloud Security Architect | AI & Enablement Builder | Field-Focused Technologist
 
